@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Personal</title>
+  
+  <link rel="stylesheet" href="estilos.css">
+  <!-- Fuentes e Iconos desde CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVEGACIÓN ================= -->
+  <header class="header">
+    <div class="logo">
+      <a href="#inicio">MiPortafolio<span>.</span></a>
+    </div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#inicio"><i class="fas fa-home"></i> Inicio</a></li>
+        <li><a href="#sobre-mi"><i class="fas fa-user"></i> Sobre mí</a></li>
+        <li><a href="#proyectos"><i class="fas fa-code"></i> Proyectos</a></li>
+        <li><a href="#galeria"><i class="fas fa-images"></i> Galería</a></li>
+        <li><a href="#videos"><i class="fas fa-video"></i> Videos</a></li>
+        <li><a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= BANNER / CARRUSEL ================= -->
+  <section id="inicio" class="hero-carousel">
+    <div class="carousel-container">
+      <div class="slide" id="slide-1">
+        <img src="https://picsum.photos/id/180/1600/600" alt="Desarrollo Web">
+        <div class="slide-content">
+          <h2>Desarrollo & Diseño Web</h2>
+          <p>Creando soluciones digitales modernas y funcionales.</p>
+          <a href="#proyectos" class="btn">Ver Trabajos</a>
+        </div>
+      </div>
+      <div class="slide" id="slide-2">
+        <img src="https://picsum.photos/id/3/1600/600" alt="Sistemas y Software">
+        <div class="slide-content">
+          <h2>Proyectos de Software</h2>
+          <p>Sistemas a medida para la gestión y optimización de negocios.</p>
+          <a href="#proyectos" class="btn">Explorar</a>
+        </div>
+      </div>
+      <div class="slide" id="slide-3">
+        <img src="https://picsum.photos/id/119/1600/600" alt="Creatividad y Tecnología">
+        <div class="slide-content">
+          <h2>Tecnología e Innovación</h2>
+          <p>Aprendiendo y aplicando constantemente nuevas herramientas.</p>
+          <a href="#contacto" class="btn">Contáctame</a>
+        </div>
+      </div>
+    </div>
+    <!-- Indicadores del carrusel -->
+    <div class="carousel-nav">
+      <a href="#slide-1"></a>
+      <a href="#slide-2"></a>
+      <a href="#slide-3"></a>
+    </div>
+  </section>
+
+  <!-- ================= SECCIÓN: SOBRE MÍ ================= -->
+  <section id="sobre-mi" class="section main-section">
+    <div class="container">
+      <h2 class="section-title">Sobre Mí</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>¡Hola! Soy profesional e independiente en el área de Informática y Computación. Apasionada por el aprendizaje continuo, la resolución de problemas técnicos y el desarrollo de software intuitivo y eficiente.</p>
+          <div class="skills">
+            <span class="skill-tag">HTML5 & CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">SQL & MySQL</span>
+            <span class="skill-tag">Gestión de Bases de Datos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= SECCIÓN: PROYECTOS ================= -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <h2 class="section-title">Mis Proyectos</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://picsum.photos/id/1060/400/250" alt="Sistema POS Cafetería">
+          </div>
+          <div class="project-info">
+            <h3>Sistema de Ventas & Inventario</h3>
+            <p>Aplicación de punto de venta (POS) orientada a la gestión de inventario, productos y control de caja.</p>
+            <div class="project-tags">
+              <span>SQL</span>
+              <span>C#</span>
+            </div>
+            <a href="#" class="project-link">Ver detalles &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://picsum.photos/id/20/400/250" alt="Administración MySQL">
+          </div>
+          <div class="project-info">
+            <h3>Gestión de Bases de Datos</h3>
+            <p>Diseño de esquemas, optimización de consultas SQL y configuración de privilegios y seguridad de usuarios en MySQL.</p>
+            <div class="project-tags">
+              <span>MySQL</span>
+              <span>XAMPP</span>
+            </div>
+            <a href="#" class="project-link">Ver detalles &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://picsum.photos/id/48/400/250" alt="Diseño Web">
+          </div>
+          <div class="project-info">
+            <h3>Sitio Web Institucional</h3>
+            <p>Maquetación web responsive con enfoque en rendimiento, accesibilidad y diseño moderno.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+            <a href="#" class="project-link">Ver detalles &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= SECCIÓN: GALERÍA DE IMÁGENES ================= -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <h2 class="section-title">Galería de Imágenes</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://picsum.photos/id/1/600/400" alt="Espacio de trabajo">
+          <div class="overlay"><span>Desarrollo</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/id/60/600/400" alt="Equipo informático">
+          <div class="overlay"><span>Tecnología</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/id/160/600/400" alt="Análisis de datos">
+          <div class="overlay"><span>Sistemas</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/id/201/600/400" alt="Diseño de interfaz">
+          <div class="overlay"><span>UI/UX</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= SECCIÓN: VIDEOS ================= -->
+  <section id="videos" class="section">
+    <div class="container">
+      <h2 class="section-title">Sección de Videos</h2>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="Demostración de Software" allowfullscreen></iframe>
+          </div>
+          <h3>Demostración de Software POS</h3>
+          <p>Explicación del funcionamiento del módulo de ventas e inventario.</p>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="Tutorial de Base de Datos" allowfullscreen></iframe>
+          </div>
+          <h3>Creación e Instalación de BD MySQL</h3>
+          <p>Paso a paso de instalación de servidor local y gestión de usuarios.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PIE DE PÁGINA / FOOTER ================= -->
+  <footer class="footer" id="contacto">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        
+        <!-- Columna 1: Presentación / Info -->
+        <div class="footer-col">
+          <h3>Sobre Mi Portafolio</h3>
+          <p>Plataforma para dar a conocer mis proyectos informáticos, desarrollo web y soluciones de software.</p>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Enlaces Rápidos -->
+        <div class="footer-col">
+          <h3>Navegación Rápida</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#videos">Videos</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Contacto Directo -->
+        <div class="footer-col">
+          <h3>Información de Contacto</h3>
+          <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> Puno, Perú</li>
+            <li><i class="fas fa-envelope"></i> contacto@miportafolio.com</li>
+            <li><i class="fas fa-phone"></i> +51 900 000 000</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Barra inferior de copyright -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Todos los derechos reservados. Diseñado con HTML y CSS puro.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
